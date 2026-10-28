@@ -17,7 +17,7 @@ jobs:
     steps:
       - name: Checkout repository
         # 使用 v4 版本，避免 Node.js 20 弃用警告
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           # 必须配置用户信息，否则 git commit 会报错
